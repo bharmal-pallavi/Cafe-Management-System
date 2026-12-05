@@ -43,7 +43,7 @@ def connect_db():
             host="127.0.0.1",
             port=3306,
             user="root",
-            password="mysql",
+            password=".......",
             database="cafe_management",
             connection_timeout=5,
             use_pure=True
